@@ -40,3 +40,10 @@
 **My calls**
 - I'm not using the github-readme-stats public instance. It's often rate-limited and then shows a broken image.
 - I'm not adding "auto-updating sections" beyond the snake, because there's no blog or feed to pull from.
+
+## Revision (2026-12-08, second pass)
+
+- The contribution snake and its workflow are removed. Kevin finds the snake too common.
+- The static test-report block becomes `assets/test-run.svg`, an animated Playwright-style run that loops every 10s. It is pure CSS inside the SVG and served from the repo, so GitHub's image proxy can't time out on it. When the viewer has reduced motion turned on, it shows the finished run.
+- The eight gray skill tags are gone. Two of them consistently failed to load through GitHub's image proxy (504). Their content now appears as a line of small text in each core-expertise card.
+- LinkedIn moves up under the intro, and the separate Connect section goes away.

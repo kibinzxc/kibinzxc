@@ -1,10 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:185FA5,100:1D9E75&height=160&section=header&text=Kevin%20Almirante&fontSize=36&fontColor=ffffff&fontAlign=50&fontAlignY=45&desc=QA%20Automation%20Engineer&descAlign=50&descAlignY=68&descSize=16&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:185FA5,100:1D9E75&height=160&section=header&text=Kevin%20Almirante&fontSize=36&fontColor=ffffff&fontAlign=50&fontAlignY=45&desc=QA%20Automation%20Engineer&descAlign=50&descAlignY=68&descSize=16&animation=twinkling" width="100%" alt="Kevin Almirante, QA Automation Engineer"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=1D9E75&center=true&vCenter=true&width=500&lines=QA+Automation+Engineer;with+a+developer%27s+background;tests+built+like+production+code;Playwright+%C2%B7+Pytest+%C2%B7+CI+on+every+deploy" alt="Typing intro"/>
 
 <p>QA automation engineer with a full-stack dev background. I read the code before I test it, and I write test suites the way developers write software: maintainable, reviewed and running in CI. Building apps is my side hobby.</p>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kdalmirante)
 
 </div>
 
@@ -37,19 +39,9 @@
 
 ## 🧾 Test report
 
-```console
-$ npx playwright test kevin.spec.ts
-
-Running 5 tests using 1 worker
-
-  ✓  kevin › automates E2E flows with Playwright + TypeScript
-  ✓  kevin › validates APIs and contracts
-  ✓  kevin › runs every suite in CI on deploy
-  ✓  kevin › reads the source before writing the test
-  ✓  kevin › builds full-stack apps for fun
-
-  5 passed
-```
+<div align="center">
+<img src="assets/test-run.svg" width="640" alt="Playwright test run: 5 tests about Kevin, all passed"/>
+</div>
 
 ---
 
@@ -60,36 +52,27 @@ Running 5 tests using 1 worker
     <td width="50%">
       <h3>🎭 E2E Automation</h3>
       <p>Playwright test suites across web platforms with TypeScript and JavaScript</p>
+      <sub>Functional · UI/UX · Manual & regression testing</sub>
     </td>
     <td width="50%">
       <h3>🔌 API & Integration Testing</h3>
       <p>REST API validation, request/response assertion, and contract testing</p>
+      <sub>Backed by full-stack web development experience</sub>
     </td>
   </tr>
   <tr>
     <td width="50%">
       <h3>🚀 CI/CD & DevOps</h3>
       <p>GitHub Actions pipelines for automated test runs on every deployment</p>
+      <sub>Test planning & strategy</sub>
     </td>
     <td width="50%">
       <h3>🐛 Bug Investigation</h3>
       <p>Root cause analysis using Sentry, Jam, and network/console diagnostics</p>
+      <sub>Bug tracking & reporting · Data-driven debugging · Data analytics</sub>
     </td>
   </tr>
 </table>
-
----
-
-## 🛠️ Skills
-
-![Manual Testing](https://img.shields.io/badge/Manual%20%26%20Regression%20Testing-444?style=flat-square)
-![UI UX Testing](https://img.shields.io/badge/UI%2FUX%20Testing-444?style=flat-square)
-![Functional Testing](https://img.shields.io/badge/Functional%20Testing-444?style=flat-square)
-![Test Planning](https://img.shields.io/badge/Test%20Planning%20%26%20Strategy-444?style=flat-square)
-![Bug Tracking](https://img.shields.io/badge/Bug%20Tracking%20%26%20Reporting-444?style=flat-square)
-![Data Analytics](https://img.shields.io/badge/Data%20Analytics-444?style=flat-square)
-![Full Stack](https://img.shields.io/badge/Full--Stack%20Web%20Development-444?style=flat-square)
-![Data Driven](https://img.shields.io/badge/Data--Driven%20Debugging-444?style=flat-square)
 
 ---
 
@@ -99,23 +82,8 @@ Running 5 tests using 1 worker
 
 <img src="https://streak-stats.demolab.com?user=kibinzxc&theme=transparent&hide_border=true&ring=1D9E75&fire=185FA5&currStreakLabel=1D9E75" alt="GitHub streak"/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kibinzxc/kibinzxc/output/github-snake-dark.svg"/>
-  <img src="https://raw.githubusercontent.com/kibinzxc/kibinzxc/output/github-snake.svg" alt="Contribution snake"/>
-</picture>
-
-</div>
-
----
-
-## 📫 Connect
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kdalmirante)
-
 </div>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1D9E75,100:185FA5&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1D9E75,100:185FA5&height=100&section=footer" width="100%" alt=""/>
 </div>
