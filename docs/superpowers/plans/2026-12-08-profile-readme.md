@@ -37,7 +37,7 @@
 
 - [ ] **Step 1: Write the workflow.** It triggers on `schedule: cron "0 0 * * *"`, `workflow_dispatch`, and `push` to `main`. Set `permissions: contents: write`. Steps:
   - `Platane/snk/svg-only@v3` with `github_user_name: ${{ github.repository_owner }}` and outputs `dist/github-snake.svg` and `dist/github-snake-dark.svg?palette=github-dark`.
-  - `crazy-max/ghaction-github-pages@v4` with `target_branch: output` and `build_dir: dist`, plus env `GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}`.
+  - `crazy-max/ghaction-github-pages@v5` with `target_branch: output` and `build_dir: dist`, plus env `GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}`.
 - [ ] **Step 2: Verify that the YAML parses.** Run `python -c "import yaml,sys;yaml.safe_load(open('.github/workflows/snake.yml'))"`. Expected: no output, exit code 0.
 - [ ] **Step 3: Commit** with the message `ci: add contribution snake workflow`.
 
